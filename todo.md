@@ -19,4 +19,9 @@
 
 ## Finalizare
 - [x] Verificare finală design și conținut
-- [ ] Checkpoint final
+- [x] Checkpoint final
+
+## Îmbunătățiri solicitate
+- [x] Modificare culoare footer (nu negru, culoare din paletă)
+- [x] Adăugare componente accordion/toggle pentru secțiuni expandabile
+- [ ] Checkpoint final cu modificările

@@ -2,14 +2,14 @@ import { Button } from "@/components/ui/button";
 
 export default function Footer() {
   return (
-    <footer className="bg-foreground text-background py-16">
+    <footer className="bg-gradient-to-br from-primary/90 via-secondary/90 to-tertiary/90 text-white py-16">
       <div className="container">
         {/* CTA Section */}
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Gata să transformi produsele obișnuite în oferte irezistibile?
           </h2>
-          <p className="text-lg mb-8 text-background/80">
+          <p className="text-lg mb-8 text-white/90">
             Programează o întâlnire gratuită și descoperă cum Breakthrough Copy GPT poate revoluționa comunicarea ta de vânzare.
           </p>
           <Button 
@@ -31,7 +31,7 @@ export default function Footer() {
         <div className="border-t border-background/20 my-8" />
 
         {/* Copyright */}
-        <div className="text-center text-background/70">
+        <div className="text-center text-white/80">
           <p>© 2024 parte a ecosistemului Hello Business, dezvoltat de Mitruț Dănuț</p>
         </div>
       </div>
