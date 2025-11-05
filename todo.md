@@ -29,4 +29,12 @@
 ## Corecții finale
 - [x] Corectare text "Cunoaște produsul tău, îl dorește..." (trebuie "dorește-l")
 - [x] Eliminare bucată ondulată albă de la header
-- [ ] Checkpoint final cu corecțiile
+- [x] Checkpoint final cu corecțiile
+
+## Deployment GitHub Pages
+- [x] Configurare HashRouter în App.tsx
+- [x] Configurare base path în vite.config.ts
+- [x] Schimbare fallback route din NotFound în Home
+- [ ] Build pentru producție
+- [ ] Deployment pe GitHub Pages cu ștergere fișiere vechi
+- [ ] Verificare finală site live
