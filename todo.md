@@ -1,0 +1,22 @@
+# Project TODO
+
+## Design și Structură
+- [x] Implementare paletă de culori din Cognitive Architecture
+- [x] Design banner header mai lat cu textură de fundal elegantă
+- [x] Structură de navigație și layout complet
+
+## Conținut
+- [x] Clonare conținut complet de pe site-ul original
+- [x] Aplicare reguli de majuscule (doar primul cuvânt în titluri/subtitluri)
+- [x] Formatare corectă text (majusculă după punct și substantive proprii)
+
+## Funcționalități
+- [x] Buton CTA la început: "Programează o întâlnire gratuită" (link Calendly)
+- [x] Buton CTA la final: "Programează o întâlnire gratuită" (link Calendly)
+
+## Footer
+- [x] Footer cu text: © 2024 parte a ecosistemului Hello Business, dezvoltat de Mitruț Dănuț
+
+## Finalizare
+- [x] Verificare finală design și conținut
+- [ ] Checkpoint final
