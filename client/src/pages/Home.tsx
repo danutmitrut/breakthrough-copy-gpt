@@ -125,7 +125,7 @@ export default function Home() {
                 </AccordionTrigger>
                 <AccordionContent>
                   <div className="bg-success/10 p-6 rounded-lg">
-                    <p className="mb-4">Cunoaște produsul tău, dorește-l și trebuie doar să știe "oferta".</p>
+                    <p className="mb-4">Cunoaște produsul tău, îl dorește și trebuie doar să știe "oferta".</p>
                     
                     <div className="grid md:grid-cols-2 gap-6">
                       <div>

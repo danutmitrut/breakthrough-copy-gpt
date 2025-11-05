@@ -24,4 +24,9 @@
 ## Îmbunătățiri solicitate
 - [x] Modificare culoare footer (nu negru, culoare din paletă)
 - [x] Adăugare componente accordion/toggle pentru secțiuni expandabile
-- [ ] Checkpoint final cu modificările
+- [x] Checkpoint final cu modificările
+
+## Corecții finale
+- [x] Corectare text "Cunoaște produsul tău, îl dorește..." (trebuie "dorește-l")
+- [x] Eliminare bucată ondulată albă de la header
+- [ ] Checkpoint final cu corecțiile
